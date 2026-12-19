@@ -2,7 +2,7 @@
 
 ![image](https://github.com/yamogoo/alma-icons/blob/main/shared/images/alma-icons-logo--lg.png)
 
-![Version](https://img.shields.io/badge/version-3.14.0-green)
+![Version](https://img.shields.io/badge/version-3.15.0-green)
 
 [![License: CC BY-NC](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-nc.svg)](./LICENSE)
 
@@ -10,15 +10,46 @@
 
 Alma Icons is a **production-ready icon system** designed for scalable UI products.
 
-The library includes **1340 icons** (630 outline, 630 fill) built on a consistent **100–500 weight stroke system** with a stable, versioned taxonomy.
+The library includes **631 distinct icon names** and **6,310 standard SVG variants** across `outline` and `fill` styles and weights **100–500**.
 
 Perfect for design systems, product interfaces, and long-term UI development.
 
-- **1340 icons** (630 outline, 630 fill)
+- **633 icon names**, **6,310 standard variants** (3,155 outline, 3,155 fill)
 - **2 styles**: `fill` & `outline`
 - **5 weights**: `100` - `500`
 - Stable, scalable taxonomy
 - Strict geometric consistency
+
+## Icon counts
+
+Verified against `packages/alma-icons/icons/` and generated package metadata for **v3.14.0** on **2026-11-12**:
+
+| What is counted | Count |
+| --- | ---: |
+| Distinct icon names (`iconNames`) | 633 |
+| Standard variants (`iconFullNames`): `outline`/`fill` × weights `100`, `200`, `300`, `400`, `500` | 6,295 |
+| Outline standard variants | 3,155 |
+| Fill standard variants | 3,155 |
+| Additional legacy SVG files (`legacyIconFullNames`) | 26 |
+| Total SVG files / lazy SVG manifest entries | 6,321 |
+
+The 26 legacy files comprise 10 `squared` variants of `download` and `upload`, 10 `mcpServer` exports with weight suffixes such as `100-1`, and 6 variants with nonstandard weights (`30`, `50`, `600`, `700`). They are included in the lazy SVG manifest but excluded from the standard React/Vue icon API.
+
+**625 names have all 10 standard variants.** The remaining 8 names have partial coverage: `download`, `upload`, `flameInversed`, `fluorescentLampInverse`, `mascotYamogoo`, `pressure`, `mediaPlay`, and `mdeiaPlay`. The existing `mdeiaPlay` spelling is counted as a separate identifier; it contains the `outline_400` variant missing under `mediaPlay`. Counts describe the current files and identifiers, not a guaranteed 633 × 2 × 5 matrix. Use `hasIconVariant` to check availability.
+
+After regenerating the package, check its counts from the repository root:
+
+```bash
+node --input-type=module <<'JS'
+import { iconNames, iconFullNames, legacyIconFullNames } from './packages/alma-icons/dist/metadata.js';
+console.table({
+  iconNames: iconNames.length,
+  standardVariants: iconFullNames.length,
+  legacySvgFiles: legacyIconFullNames.length,
+  totalSvgFiles: iconFullNames.length + legacyIconFullNames.length,
+});
+JS
+```
 
 ## Demo
 
@@ -32,7 +63,7 @@ Explore the full library in Figma:
 
 ## Preview
 
-Here are just a few examples (each available in 2 styles × 5 weights):
+Here are just a few examples (variant availability depends on the icon):
 
 | Icon name      | Fill (300)                                                                                               | Outline (300)                                                                                               |
 | -------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
@@ -41,7 +72,7 @@ Here are just a few examples (each available in 2 styles × 5 weights):
 | `bag`          | ![](https://github.com/yamogoo/alma-icons/blob/main/packages/alma-icons/icons/shoppingBag_fill_300.svg)  | ![](https://github.com/yamogoo/alma-icons/blob/main/packages/alma-icons/icons/shoppingBag_outline_300.svg)  |
 | `folderClosed` | ![](https://github.com/yamogoo/alma-icons/blob/main/packages/alma-icons/icons/folderClosed_fill_300.svg) | ![](https://github.com/yamogoo/alma-icons/blob/main/packages/alma-icons/icons/folderClosed_outline_300.svg) |
 
-> 👉 Every icon supports **weights 100 → 500**.
+> 👉 Standard weights are **100 → 500**. Most icons have both styles at every weight; see the coverage notes above for exceptions.
 
 ## Installation
 
