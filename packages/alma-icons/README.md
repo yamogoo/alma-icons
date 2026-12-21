@@ -2,7 +2,7 @@
 
 ![image](https://github.com/yamogoo/alma-icons/blob/main/shared/images/alma-icons-logo--lg.png)
 
-![Version](https://img.shields.io/badge/version-3.15.0-green)
+![Version](https://img.shields.io/badge/version-3.16.0-green)
 
 [![License: CC BY-NC](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-nc.svg)](./LICENSE)
 
@@ -10,11 +10,11 @@
 
 Alma Icons is a **production-ready icon system** designed for scalable UI products.
 
-The library includes **631 distinct icon names** and **6,310 standard SVG variants** across `outline` and `fill` styles and weights **100–500**.
+The library includes **638 distinct icon names** and **6,401 standard SVG variants** across `outline` and `fill` styles and weights **100–500**.
 
 Perfect for design systems, product interfaces, and long-term UI development.
 
-- **633 icon names**, **6,310 standard variants** (3,155 outline, 3,155 fill)
+- **638 icon names**, **6,401 standard variants** (3,200 outline, 3,200 fill)
 - **2 styles**: `fill` & `outline`
 - **5 weights**: `100` - `500`
 - Stable, scalable taxonomy
@@ -26,16 +26,16 @@ Verified against `packages/alma-icons/icons/` and generated package metadata for
 
 | What is counted | Count |
 | --- | ---: |
-| Distinct icon names (`iconNames`) | 633 |
-| Standard variants (`iconFullNames`): `outline`/`fill` × weights `100`, `200`, `300`, `400`, `500` | 6,295 |
-| Outline standard variants | 3,155 |
-| Fill standard variants | 3,155 |
+| Distinct icon names (`iconNames`) | 638 |
+| Standard variants (`iconFullNames`): `outline`/`fill` × weights `100`, `200`, `300`, `400`, `500` | 6,401 |
+| Outline standard variants | 3,200 |
+| Fill standard variants | 3,200 |
 | Additional legacy SVG files (`legacyIconFullNames`) | 26 |
-| Total SVG files / lazy SVG manifest entries | 6,321 |
+| Total SVG files / lazy SVG manifest entries | 6,401 |
 
 The 26 legacy files comprise 10 `squared` variants of `download` and `upload`, 10 `mcpServer` exports with weight suffixes such as `100-1`, and 6 variants with nonstandard weights (`30`, `50`, `600`, `700`). They are included in the lazy SVG manifest but excluded from the standard React/Vue icon API.
 
-**625 names have all 10 standard variants.** The remaining 8 names have partial coverage: `download`, `upload`, `flameInversed`, `fluorescentLampInverse`, `mascotYamogoo`, `pressure`, `mediaPlay`, and `mdeiaPlay`. The existing `mdeiaPlay` spelling is counted as a separate identifier; it contains the `outline_400` variant missing under `mediaPlay`. Counts describe the current files and identifiers, not a guaranteed 633 × 2 × 5 matrix. Use `hasIconVariant` to check availability.
+**638 names have all 10 standard variants.** The remaining 8 names have partial coverage: `download`, `upload`, `flameInversed`, `fluorescentLampInverse`, `mascotYamogoo`, `pressure`, `mediaPlay`, and `mdeiaPlay`. The existing `mdeiaPlay` spelling is counted as a separate identifier; it contains the `outline_400` variant missing under `mediaPlay`. Counts describe the current files and identifiers, not a guaranteed 633 × 2 × 5 matrix. Use `hasIconVariant` to check availability.
 
 After regenerating the package, check its counts from the repository root:
 
